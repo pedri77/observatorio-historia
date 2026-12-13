@@ -1,5 +1,5 @@
 import {useEffect, useRef} from 'react';
-import {DOC009, FECHAS, PANEL, PREGUNTAS, REPO} from '../content';
+import {DOC009, FECHAS, PANEL, PREGUNTAS, REPO, UNIDAD, UNIDAD_PDF} from '../content';
 import {useAparecer} from '../hooks/useAparecer';
 import {nf} from '../lib/formato';
 import {Cabecera, Fuente} from './Escena';
@@ -66,6 +66,11 @@ export function ParaTi() {
               </li>
             ))}
           </ol>
+          <p className="mt-6 max-w-3xl text-body">
+            <b>¿Das clase?</b> Estas cuatro preguntas son una unidad didáctica de tres sesiones para el curso de especialización en ciberseguridad de FP, con ficha, rúbrica y guía docente.{' '}
+            <a className="font-semibold underline" href={UNIDAD}>Ver la unidad ↗</a>{' · '}
+            <a className="font-semibold underline" href={UNIDAD_PDF}>Material de aula en PDF ↗</a>
+          </p>
         </div>
         <div data-aparece style={{'--i': 4} as React.CSSProperties} className="mt-16 flex flex-wrap gap-4">
           <a href={PANEL} className="rounded-full bg-noche px-7 py-4 font-semibold text-oro">Abrir el observatorio</a>
